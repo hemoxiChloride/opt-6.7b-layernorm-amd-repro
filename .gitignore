@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Results (keep .gitkeep, ignore actual output files)
+results/*.json
+results/*.csv
+results/*.txt
+results/*.log
+!results/.gitkeep
+
+# Reference repo build artifacts (inside reference/)
+reference/**/*.so
+reference/**/*.o
+reference/**/build/
+reference/**/__pycache__/
+reference/**/*.egg-info/
+
+# HIP / ROCm build artifacts (top-level patches/working_copy)
+patches/working_copy/**/*.so
+patches/working_copy/**/*.o
+patches/working_copy/**/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store

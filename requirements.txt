@@ -1,0 +1,19 @@
+# ── PyTorch (ROCm) ─────────────────────────────────────────────────────────────
+# TODO: pin the exact ROCm wheel once hardware recon confirms the ROCm version.
+# On the MI300X RunPod instance, run `rocminfo | grep 'ROCm'` first, then
+# replace the line below with the appropriate wheel URL from:
+#   https://download.pytorch.org/whl/rocm<VERSION>/
+#
+# Example (ROCm 6.2, adjust as needed):
+#   torch @ https://download.pytorch.org/whl/rocm6.2/torch-2.4.0%2Brocm6.2-cp311-cp311-linux_x86_64.whl
+#
+# For a CPU-only dev environment (e.g. local testing without GPU):
+#   torch>=2.4.0
+#
+# torch  # <-- uncomment and pin after hardware recon
+
+# ── HuggingFace (needed for OPT-6.7B config and tokenizer) ────────────────────
+transformers==4.46.3
+
+# ── Benchmark / analysis utilities ────────────────────────────────────────────
+numpy>=1.26.0
